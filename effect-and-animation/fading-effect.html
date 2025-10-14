@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fade effect</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function () {
+            $('#fadeInButton').click(function () {
+                $('#box').fadeIn(1000); // fade in 1 sec
+            })
+
+            $('#fadeOutButton').click(function () {
+                $('#box').fadeOut(1000); // fade out 1 sec
+            })
+
+            $('#fadeToggleButton').click(function () {
+                $('#box').fadeToggle(1000); // fade toggle 1 sec
+            })
+        })
+
+    </script>
+</head>
+
+<body>
+    <div id="box" style="width: 100px; height: 100px; background-color: rgb(78, 107, 110);"></div>
+    <button id="fadeInButton">Fade in</button><br>
+    <button id="fadeOutButton">Fade out</button><br>
+    <button id="fadeToggleButton">Fade toggle</button>
+
+</body>
+
+</html>

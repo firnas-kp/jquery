@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom animation</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function () {
+            $("#animateBtn").click(function () {
+                $("#box").animate({
+                    height: '300px',
+                    width: '300px',
+                    opacity: 0.5,
+                    fontSize: '40px'
+                }, 2000); //duration 2 sec
+            });
+        })
+    </script>
+</head>
+
+<body>
+    <div id="box" style="width: 100px; height: 100px; background-color: rgb(218, 246, 8);"></div>
+    <button id="animateBtn">Animate</button>
+</body>
+
+</html>

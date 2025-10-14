@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliding effects</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+        <script>
+            $(document).ready(function(){
+                $("#SlideUP").click(function(){
+                    $("#menu").slideUp(300);
+                });
+                $("#SlideDown").click(function(){
+                    $("#menu").slideDown(3000);
+                });
+                $("#SlideToggle").click(function(){
+                    $("#menu").slideToggle(7000);
+                });
+            })
+        </script>
+</head>
+<body>
+    <div id="menu" style="background-color: lawngreen; padding: 300px;">
+        <p>this is a menu content</p>
+    </div>
+
+    <button id="SlideUP">SlideUP</button>
+        <button id="SlideDown">SlideDown</button>
+    <button id="SlideToggle">SlideToggle</button>
+</body>
+</html>
