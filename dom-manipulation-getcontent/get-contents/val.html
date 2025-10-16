@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>value</title>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <input type="text" id="input" value="Hello jquery">
+    <button id="get-val">Get Value</button>
+
+    <script>
+        $("#get-val").click(function(){
+            let value = $("#input").val(); // get value of input field
+            alert("Input Value: " + value);
+        })
+       
+    </script>
+</body>
+</html>
